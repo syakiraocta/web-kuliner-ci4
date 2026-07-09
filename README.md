@@ -45,28 +45,27 @@ Silakan gunakan akun di bawah ini untuk menguji hak akses sistem:
    * Password: 123456
 
 ---
-
 ## 📸 Dokumentasi & Fitur Utama
 
 ### 1. Halaman Autentikasi & Validasi Rute Ketat
 Tampilan login responsif menggunakan NiceAdmin template dengan session handling yang aman dari bypass URL.
-![Halaman Login](screenshoot/Login Page.png)
+![Halaman Login](screenshoot/Login_Page.png)
 
 ### 2. Dashboard Manajemen Konten (CRUD)
 Fungsi manajemen penuh untuk menambah, melihat, mengubah, dan menghapus objek kuliner disertai dengan penanganan data yang dinamis.
 
 * Tampilan Data Kuliner (Read):
-![Read Data](screenshoot/CRUD/Read Data.png)
+![Read Data](screenshoot/CRUD/Read.png)
 
 * Form Tambah Data Kuliner (Create):
-![Create Data](screenshoot/CRUD/Create Data.png)
+![Create Data](screenshoot/CRUD/Create.png)
 
 * Form Edit Data Kuliner (Update):
-![Update Data](screenshoot/CRUD/Update Data.png)
+![Update Data](screenshoot/CRUD/Update.png)
 
 * Fungsi Hapus Data Kuliner (Delete):
 ![Delete Data](screenshoot/CRUD/Delete.png)
 
 ### 3. Integrasi Peta Interaktif Leaflet.js
 Fitur pemetaan koordinat otomatis via klik peta lokasi kuliner dan terintegrasi dengan Nominatim API OpenStreetMap.
-![Peta Interaktif](screenshoot/Integrasi Peta Interaktif Leaflet.js.png)
+![Peta Interaktif](screenshoot/Integrasi_Peta_Interaktif_Leaflet.js.png)
