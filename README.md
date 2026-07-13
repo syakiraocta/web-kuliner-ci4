@@ -5,6 +5,7 @@ Proyek Tugas Akhir Pemrograman Web Lanjut untuk pemetaan dan manajemen data obje
 ## 👥 Anggota Tim
 * Syakira Octa Fitria (@syakiraocta) - A11.2024.15816
 * Azyumarda Azra (@mardazra) - A11.2024.16016
+* Zaskya Maula Azni (@Azni29)- A11.2024.16037
 
 
 ---
